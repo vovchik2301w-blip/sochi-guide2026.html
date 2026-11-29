@@ -1,0 +1,26 @@
+{
+  "name": "Мобильный путеводитель 2026 — Vikatrevel55",
+  "short_name": "Путеводитель 2026",
+  "description": "Мобильный путеводитель 2026 по Адлеру, Сириусу, Сочи и Красной Поляне от Виктории (Vikatrevel55)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8fa",
+  "theme_color": "#0284c7",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
