@@ -1,0 +1,17 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Путеводитель: Сочи, Адлер, Сириус и Красная Поляна",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "short_name": "Путеводитель Сочи",
+  "start_url": "./",
+  "theme_color": "#0ea5e9",
+  "id": "putevoditel-sochi",
+  "description": "Цифровой путеводитель по Сочи, Адлеру, Сириусу и Красной Поляне",
+  "lang": "ru",
+  "categories": [
+    "travel"
+  ]
+}
